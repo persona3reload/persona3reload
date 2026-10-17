@@ -8,7 +8,7 @@
     
 <h5 align="center">
  
-  ![crows](https://komarev.com/ghpvc/?username=persona3reload&color=1a2e63&style=solid&label=fans) 
+  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=mth7fl7e2bvh0ruehizxaq3f1&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 </p> 
    <p align="center">
 
